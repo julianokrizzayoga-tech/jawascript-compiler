@@ -1,0 +1,22 @@
+tulis("Kalkulator Sederhana")
+
+a = 20
+b = 4
+
+tulis(a + b)
+tulis(a - b)
+tulis(a * b)
+
+yen a > b {
+    tulis("a luwih gedhe")
+} yen ora {
+    tulis("b luwih gedhe")
+}
+
+hitung = 1
+nalika hitung > 0 {
+    tulis(hitung)
+    hitung = hitung - 1
+}
+
+tulis("Rampung!")
